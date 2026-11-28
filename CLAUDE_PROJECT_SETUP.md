@@ -76,7 +76,7 @@ patarimas atsižvelgia į dienos oro pokytį).
 KAS TOLIAU: SD kortelės žurnalas (atsakymų istorija, koeficientai pagal sezonus); repo viešinimas
 (prieš tai - Open Sans šriftai); pasirinktinai WhatsApp dubliavimas per CallMeBot.
 
-Projekto katalogas: C:\Users\SViktoras\Documents\PlatformIO\Projects\eInkWeather
+Projekto katalogas: C:\Users\SViktoras\Documents\TinyOwl\ESP32\eInkWeather
 Repo privatus: github.com/slibbinas/eInkWeather (push per Windows Credential Manager; gh CLI nėra).
 ```
 
